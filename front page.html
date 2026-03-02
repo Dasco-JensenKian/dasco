@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Poverty</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #434343, #000000);
+            color: white;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        h1 {
+            margin-top: 30px;
+            font-size: 40px;
+            letter-spacing: 2px;
+        }
+
+        .image-container {
+            margin: 30px auto;
+            width: 85%;
+            max-width: 700px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+
+        .image-container img {
+            width: 100%;
+            display: block;
+        }
+
+        .buttons {
+            margin: 40px 0;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .buttons a {
+            text-decoration: none;
+        }
+
+        .btn {
+            background: #ffffff;
+            color: #000;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-weight: 500;
+            transition: 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+        }
+
+        .btn:hover {
+            background: #ffcc00;
+            transform: translateY(-5px);
+        }
+
+        footer {
+            margin-bottom: 20px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Poverty</h1>
+
+    <div class="image-container">
+        <img src="poverty.jpg" alt="Poverty Image" usemap="#image-map">
+    </div>
+
+    <map name="image-map">
+        <area target="_blank"
+              alt="Poverty"
+              title="Poverty"
+              href="photos.html"
+              coords="2,0,596,404"
+              shape="rect">
+    </map>
+
+    <div class="buttons">
+        <a href="about.html"><div class="btn">ABOUT</div></a>
+        <a href="Ways to Reduce.html"><div class="btn">WAYS TO REDUCE</div></a>
+        <a href="Effects.html"><div class="btn">EFFECTS</div></a>
+    </div>
+
+    <footer>
+         Jensen Kian M. Dasco
+    </footer>
+
+</body>
+</html>

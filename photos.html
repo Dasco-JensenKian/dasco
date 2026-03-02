@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Images of Poverty</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #434343, #000000);
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            font-size: 38px;
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .caption {
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background: white;
+            color: black;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #ffcc00;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Images of Poverty</h1>
+
+    <div class="gallery">
+
+        <div class="card">
+            <img src="1.jpg" alt="Children in Poverty">
+            <div class="caption">
+                Children living in underserved communities with limited access to education.
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="6.jpg" alt="Urban Poverty">
+            <div class="caption">
+                Families living in crowded urban areas with inadequate housing.
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="2.jpg" alt="Rural Poverty">
+            <div class="caption">
+                Rural communities facing food insecurity and limited job opportunities.
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="3.jpg" alt="Street Vendors">
+            <div class="caption">
+                Individuals working informal jobs to support their families.
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="4.jpg" alt="Education Access">
+            <div class="caption">
+                Students studying despite financial and resource challenges.
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="5.jpg" alt="Community Support">
+            <div class="caption">
+                Community programs helping reduce poverty and support families.
+            </div>
+        </div>
+
+    </div>
+
+    <a href="Front page.html" class="btn">← Back to Home</a>
+
+    <footer>
+         Jensen Kian M. Dasco
+    </footer>
+
+</body>
+</html>
